@@ -122,6 +122,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Odisha",
+   "data": 1798752260,
+   "size": 29599138,
+   "hash": "tUieYTcsYL45",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/odisha-2026-12-31/India_Odisha.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Sikkim",
    "data": 1798752260,
    "size": 5339740,
