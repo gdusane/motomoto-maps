@@ -2,6 +2,14 @@
  "format": 1,
  "maps": [
   {
+   "id": "India_Chandigarh",
+   "data": 1798752260,
+   "size": 1048391,
+   "hash": "A8R4wMPDX9Ch",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/chandigarh-2026-12-31/India_Chandigarh.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Lakshadweep",
    "data": 1798752260,
    "size": 225981,
