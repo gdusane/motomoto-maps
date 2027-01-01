@@ -66,6 +66,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Gujarat",
+   "data": 1798752260,
+   "size": 65102631,
+   "hash": "OP2OCrNVphVF",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/gujarat-2026-12-31/India_Gujarat.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Haryana",
    "data": 1798752260,
    "size": 47624322,
