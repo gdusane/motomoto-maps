@@ -2,6 +2,14 @@
  "format": 1,
  "maps": [
   {
+   "id": "India_Lakshadweep",
+   "data": 1798752260,
+   "size": 225981,
+   "hash": "cbPINRZAo2VS",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/lakshadweep-2026-12-31/India_Lakshadweep.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Maharashtra",
    "data": 1798579371,
    "size": 123996879,
