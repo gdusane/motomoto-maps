@@ -138,6 +138,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Punjab",
+   "data": 1798752260,
+   "size": 44182522,
+   "hash": "JzvR1bXqtxf3",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/punjab-2026-12-31/India_Punjab.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Sikkim",
    "data": 1798752260,
    "size": 5339740,
