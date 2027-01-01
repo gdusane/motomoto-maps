@@ -218,6 +218,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Tamil Nadu",
+   "data": 1798752260,
+   "size": 101723933,
+   "hash": "YFBxuAE4OZty",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/tamil-nadu-2026-12-31/India_Tamil_Nadu.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Telangana",
    "data": 1798752260,
    "size": 74234827,
