@@ -32,6 +32,14 @@
    "hash": "z1JBWR1iHnvz",
    "url": "https://github.com/gdusane/motomoto-maps/releases/download/maharashtra-2026-12-29/India_Maharashtra.mwm",
    "minApp": 261230
+  },
+  {
+   "id": "India_Tripura",
+   "data": 1798752260,
+   "size": 4410663,
+   "hash": "vDy+QpqRlJog",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/tripura-2026-12-31/India_Tripura.mwm",
+   "minApp": 261230
   }
  ]
 }
