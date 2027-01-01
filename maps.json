@@ -138,6 +138,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Madhya Pradesh",
+   "data": 1798752260,
+   "size": 100917773,
+   "hash": "diaf2Eq4S3Qr",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/madhya-pradesh-2026-12-31/India_Madhya_Pradesh.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Maharashtra",
    "data": 1798579371,
    "size": 123996879,
