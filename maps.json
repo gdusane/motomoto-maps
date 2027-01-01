@@ -42,6 +42,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Himachal Pradesh",
+   "data": 1798752260,
+   "size": 20034167,
+   "hash": "QfKSbb74dJAu",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/himachal-pradesh-2026-12-31/India_Himachal_Pradesh.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Lakshadweep",
    "data": 1798752260,
    "size": 225981,
