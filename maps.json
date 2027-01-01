@@ -50,6 +50,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Haryana",
+   "data": 1798752260,
+   "size": 47624322,
+   "hash": "2PCNX+iV1zof",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/haryana-2026-12-31/India_Haryana.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Himachal Pradesh",
    "data": 1798752260,
    "size": 20034167,
