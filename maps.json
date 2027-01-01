@@ -10,6 +10,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Arunachal Pradesh",
+   "data": 1798752260,
+   "size": 6634694,
+   "hash": "eorb/tJXZPNs",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/arunachal-pradesh-2026-12-31/India_Arunachal_Pradesh.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Chandigarh",
    "data": 1798752260,
    "size": 1048391,
