@@ -98,6 +98,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Karnataka_South",
+   "data": 1798752260,
+   "size": 55979989,
+   "hash": "ovNLORc/P9gD",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/karnataka-south-2026-12-31/India_Karnataka_South.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Lakshadweep",
    "data": 1798752260,
    "size": 225981,
