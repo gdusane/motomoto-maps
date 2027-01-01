@@ -136,6 +136,14 @@
    "hash": "vDy+QpqRlJog",
    "url": "https://github.com/gdusane/motomoto-maps/releases/download/tripura-2026-12-31/India_Tripura.mwm",
    "minApp": 261230
+  },
+  {
+   "id": "India_Uttarakhand",
+   "data": 1798752260,
+   "size": 26009337,
+   "hash": "/XfJsRnfrFjL",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/uttarakhand-2026-12-31/India_Uttarakhand.mwm",
+   "minApp": 261230
   }
  ]
 }
