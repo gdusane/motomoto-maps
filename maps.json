@@ -74,6 +74,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Karnataka_North",
+   "data": 1798752260,
+   "size": 39944866,
+   "hash": "XhMd6C66KLrU",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/karnataka-north-2026-12-31/India_Karnataka_North.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Lakshadweep",
    "data": 1798752260,
    "size": 225981,
