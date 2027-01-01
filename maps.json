@@ -250,6 +250,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Uttar Pradesh",
+   "data": 1798752260,
+   "size": 155512218,
+   "hash": "vEmfL+N3HnaM",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/uttar-pradesh-2026-12-31/India_Uttar_Pradesh.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Uttarakhand",
    "data": 1798752260,
    "size": 26009337,
