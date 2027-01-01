@@ -66,6 +66,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Jharkhand",
+   "data": 1798752260,
+   "size": 23925750,
+   "hash": "Im0t46U2gs5z",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/jharkhand-2026-12-31/India_Jharkhand.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Lakshadweep",
    "data": 1798752260,
    "size": 225981,
