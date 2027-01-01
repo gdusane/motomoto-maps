@@ -34,6 +34,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Manipur",
+   "data": 1798752260,
+   "size": 5222916,
+   "hash": "rvAmuRzgYP/b",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/manipur-2026-12-31/India_Manipur.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Nagaland",
    "data": 1798752260,
    "size": 4651747,
