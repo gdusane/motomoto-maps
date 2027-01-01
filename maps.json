@@ -232,6 +232,14 @@
    "hash": "/XfJsRnfrFjL",
    "url": "https://github.com/gdusane/motomoto-maps/releases/download/uttarakhand-2026-12-31/India_Uttarakhand.mwm",
    "minApp": 261230
+  },
+  {
+   "id": "India_West Bengal",
+   "data": 1798752260,
+   "size": 93986598,
+   "hash": "5s/1JnFd3AGY",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/west-bengal-2026-12-31/India_West_Bengal.mwm",
+   "minApp": 261230
   }
  ]
 }
