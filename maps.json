@@ -10,6 +10,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Andhra Pradesh",
+   "data": 1798752260,
+   "size": 78233780,
+   "hash": "h+4cgIraJRNJ",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/andhra-pradesh-2026-12-31/India_Andhra_Pradesh.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Arunachal Pradesh",
    "data": 1798752260,
    "size": 6634694,
