@@ -34,6 +34,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Nagaland",
+   "data": 1798752260,
+   "size": 4651747,
+   "hash": "+1zDMgzkKxtW",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/nagaland-2026-12-31/India_Nagaland.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Tripura",
    "data": 1798752260,
    "size": 4410663,
