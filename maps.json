@@ -186,6 +186,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Rajasthan",
+   "data": 1798752260,
+   "size": 72123739,
+   "hash": "ZvF/gTHO78tl",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/rajasthan-2026-12-31/India_Rajasthan.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Sikkim",
    "data": 1798752260,
    "size": 5339740,
