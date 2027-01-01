@@ -18,6 +18,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Goa",
+   "data": 1798752260,
+   "size": 5772845,
+   "hash": "LZsJewsTCy/O",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/goa-2026-12-31/India_Goa.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Lakshadweep",
    "data": 1798752260,
    "size": 225981,
