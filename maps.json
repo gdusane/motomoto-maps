@@ -26,6 +26,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Chhattisgarh",
+   "data": 1798752260,
+   "size": 22947893,
+   "hash": "YSQMujMi0BiU",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/chhattisgarh-2026-12-31/India_Chhattisgarh.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Delhi",
    "data": 1798752260,
    "size": 17564535,
