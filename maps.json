@@ -26,6 +26,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Bihar",
+   "data": 1798752260,
+   "size": 60150211,
+   "hash": "CVBZAy8IiDtk",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/bihar-2026-12-31/India_Bihar.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Chandigarh",
    "data": 1798752260,
    "size": 1048391,
