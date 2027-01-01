@@ -50,6 +50,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Jammu and Kashmir",
+   "data": 1798752260,
+   "size": 20948510,
+   "hash": "HNv6ipcq6L7t",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/jammu-and-kashmir-2026-12-31/India_Jammu_and_Kashmir.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Lakshadweep",
    "data": 1798752260,
    "size": 225981,
