@@ -130,6 +130,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Kerala",
+   "data": 1798752260,
+   "size": 121598277,
+   "hash": "6xUqOOAvrcV5",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/kerala-2026-12-31/India_Kerala.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Lakshadweep",
    "data": 1798752260,
    "size": 225981,
