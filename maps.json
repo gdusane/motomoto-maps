@@ -66,6 +66,14 @@
    "minApp": 261230
   },
   {
+   "id": "India_Mizoram",
+   "data": 1798752260,
+   "size": 10780056,
+   "hash": "IpJ46PzM967e",
+   "url": "https://github.com/gdusane/motomoto-maps/releases/download/mizoram-2026-12-31/India_Mizoram.mwm",
+   "minApp": 261230
+  },
+  {
    "id": "India_Nagaland",
    "data": 1798752260,
    "size": 4651747,
